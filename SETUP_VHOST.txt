@@ -1,0 +1,16 @@
+MANUAL SETUP REQUIRED:
+
+1. Open Notepad as Administrator
+2. Open file: C:\Windows\System32\drivers\etc\hosts
+3. Add this line at the end:
+   127.0.0.1       ann.local
+
+4. Save and close
+
+5. Restart Apache in XAMPP Control Panel
+
+6. Update .env file APP_URL to: http://ann.local
+
+7. Access: http://ann.local/admin/login
+   Email: admin@ann.com
+   Password: admin123
